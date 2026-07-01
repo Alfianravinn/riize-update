@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RIIZE UPDATE | Members</title>
+
+    <link rel="stylesheet" href="members.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    
+<nav>
+
+    <a href="index.html" class="logo">
+        RIIZE UPDATE
+    </a>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="index.html#about">About</a></li>
+
+        <li><a href="members.html" class="active">Members</a></li>
+
+        <li><a href="schedule.html">Schedule</a></li>
+
+        <li><a href="gallery.html">Gallery</a></li>
+
+        <li><a href="achievement.html">Achievement</a></li>
+
+    </ul>
+
+</nav>
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="header">
+
+        <h1>RIIZE MEMBERS</h1>
+
+        <p>
+            Click on a member to view their complete profile and fun facts.
+        </p>
+
+    </section>
+
+    <!-- ================= MEMBER GRID ================= -->
+
+    <section class="members">
+
+        <!-- ================= SHOTARO ================= -->
+
+        <div class="card" onclick="openMember('shotaro')">
+
+            <img src="images/members/shotaro-cover.jpg" alt="Shotaro">
+
+            <div class="overlay">
+
+                <h2>SHOTARO</h2>
+
+                <p>Main Dancer</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= EUNSEOK ================= -->
+
+        <div class="card" onclick="openMember('eunseok')">
+
+            <img src="images/members/eunseok-cover.jpg" alt="Eunseok">
+
+            <div class="overlay">
+
+                <h2>EUNSEOK</h2>
+
+                <p>Vocalist</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= SUNGCHAN ================= -->
+
+        <div class="card" onclick="openMember('sungchan')">
+
+            <img src="images/members/sungchan-cover.jpg" alt="Sungchan">
+
+            <div class="overlay">
+
+                <h2>SUNGCHAN</h2>
+
+                <p>Rapper</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= WONBIN ================= -->
+
+        <div class="card" onclick="openMember('wonbin')">
+
+            <img src="images/members/wonbin-cover.jpg" alt="Wonbin">
+
+            <div class="overlay">
+
+                <h2>WONBIN</h2>
+
+                <p>Center • Vocalist</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= SOHEE ================= -->
+
+        <div class="card" onclick="openMember('sohee')">
+
+            <img src="images/members/sohee-cover.jpg" alt="Sohee">
+
+            <div class="overlay">
+
+                <h2>SOHEE</h2>
+
+                <p>Main Vocalist</p>
+
+            </div>
+
+        </div>
+
+        <!-- ================= ANTON ================= -->
+
+        <div class="card" onclick="openMember('anton')">
+
+            <img src="images/members/anton-cover.jpg" alt="Anton">
+
+            <div class="overlay">
+
+                <h2>ANTON</h2>
+
+                <p>Maknae</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MEMBER MODAL ================= -->
+
+    <div class="modal" id="memberModal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeMember()">&times;</span>
+
+            <div class="profile">
+
+                <!-- Foto Profil (berbeda dari cover) -->
+
+                <div class="left">
+
+                    <img id="memberImage"
+                        src="images/members/shotaro-cover.jpg",
+                        alt="Member Profile">
+
+                </div>
+
+                <!-- Biodata -->
+
+                <div class="right">
+
+                    <h1 id="memberName">SHOTARO</h1>
+
+                    <table>
+
+                        <tr>
+                            <td><b>Stage Name</b></td>
+                            <td id="stageName"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Real Name</b></td>
+                            <td id="realName"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Korean Name</b></td>
+                            <td id="koreanName"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Birthday</b></td>
+                            <td id="birth"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Nationality</b></td>
+                            <td id="nation"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Height</b></td>
+                            <td id="height"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Weight</b></td>
+                            <td id="weight"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Blood Type</b></td>
+                            <td id="blood"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>MBTI</b></td>
+                            <td id="mbti"></td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Position</b></td>
+                            <td id="position"></td>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+            <!-- Fun Facts -->
+
+            <div class="facts">
+
+                <h2>✨ Fun Facts</h2>
+
+                <ul id="factsList">
+
+                    <!-- Diisi otomatis melalui members.js -->
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="members.js"></script>
+
+</body>
+
+</html>
